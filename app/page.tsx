@@ -161,7 +161,7 @@ export default function Home() {
               <img
                 alt="Bikram Sharma - Software Engineer"
                 className="relative z-10 h-full w-full rounded-xl object-cover grayscale transition-all duration-700 hover:grayscale-0"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAJ0kTEZQ8DQCDX10eyCCvAtWWssJgeWfacmbBPyuVXKGiIZ-2BBmAOaE09TlDTyFx__EwZt72shobAg7NcGAKxLVCa3JH48WRkUed4hxuY5P7RicI9SgPecLoB4uWGv-pNWBZpC7KEXxrcGzOUIbiTGKZmOIpKv4PrzfxYXTk8--YQU4_enOn4Ou6E6BKTONP5TpCa8M4gJc4cKf3kQkZ61mhbRVCVlsSYVjMs1CR9cdDG3x51DamRxDGuu73A1M00mg_px0MlYA"
+                src="profile.png"
               />
             </div>
           </div>
